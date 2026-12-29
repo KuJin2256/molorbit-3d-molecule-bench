@@ -1,0 +1,106 @@
+{
+  "benchmark_id": "molorbit-3d-13032",
+  "problem_id": 13032,
+  "category": "B1 Visual Coding 3D 场景 · 分子结构 · 专家",
+  "scoring_mode": "binary_yes_no",
+  "criteria": [
+    {
+      "id": "VIS-01",
+      "dimension": "visual",
+      "title": "1280×720 零溢出布局与非空 WebGL 画布",
+      "pass_condition": "在 1280×720 视口下页面无横向/纵向滚动条溢出，中央 WebGL 画布正常渲染且像素方差显著非空白。",
+      "verification": "verify_ui.mjs + 视觉人工审图"
+    },
+    {
+      "id": "VIS-02",
+      "dimension": "visual",
+      "title": "三模态视觉形态区分明确",
+      "pass_condition": "球棍、空间填充（CPK 范德华）、骨架线框三种模态在画面尺寸与结构形态上差异一目了然。",
+      "verification": "verify_ui.mjs + 01/02 实拍截图"
+    },
+    {
+      "id": "VIS-03",
+      "dimension": "visual",
+      "title": "平行双键、芳香共轭键与虚线氢键清晰可辨",
+      "pass_condition": "咖啡因/阿司匹林双键呈清晰平行双柱，苯环呈外实内虚共轭结构，A-T 碱基对 2 条氢键呈发光虚线圆柱。",
+      "verification": "01/03/04 实拍截图审图"
+    },
+    {
+      "id": "VIS-04",
+      "dimension": "visual",
+      "title": "分子/模态/开关按钮激活高亮态准确且不被 hover 覆盖",
+      "pass_condition": "点击任意分子、渲染模态或开关按钮后，即使鼠标仍停留在按钮上，其计算背景色与非激活按钮存在显著对比差异且 aria-pressed='true'。",
+      "verification": "verify_ui.mjs getComputedStyle RGB 断言 + 实拍截图"
+    },
+    {
+      "id": "FUNC-01",
+      "dimension": "functional",
+      "title": "4 套经典分子一键无缝切换",
+      "pass_condition": "可在咖啡因、阿司匹林、苯环、A-T 碱基对间自由切换，分子式、原子/键计数与三维模型同步更新。",
+      "verification": "verify_ui.mjs"
+    },
+    {
+      "id": "FUNC-02",
+      "dimension": "functional",
+      "title": "三模态与电子云包络、简正热振动开关生效",
+      "pass_condition": "切换球棍/空间填充/线框及电子云包络/简正振动开关时，探针状态、振动相位推进与画面实时响应。",
+      "verification": "verify_ui.mjs"
+    },
+    {
+      "id": "FUNC-03",
+      "dimension": "functional",
+      "title": "Raycasting 点选 2 原子实时测量键长（Å）",
+      "pass_condition": "在 3D 画布中真实点击 2 个原子，右侧面板与 3D 悬浮标签同步显示精确键长（Å）及虚线连线。",
+      "verification": "verify_ui.mjs"
+    },
+    {
+      "id": "FUNC-04",
+      "dimension": "functional",
+      "title": "Raycasting 点选 3 原子实时测量键角（°）并支持清除",
+      "pass_condition": "继续点击第 3 个原子后同步绘制夹角弧线并输出三维键角（°），点击清除测量后状态归零。",
+      "verification": "verify_ui.mjs"
+    },
+    {
+      "id": "FUNC-05",
+      "dimension": "functional",
+      "title": "CPK 元素高亮过滤与观察机位复位生效",
+      "pass_condition": "点击元素芯片仅高亮该元素并淡化其余原子；拖拽旋转相机后点击复位按钮可恢复默认机位。",
+      "verification": "verify_ui.mjs"
+    },
+    {
+      "id": "QUANT-01",
+      "dimension": "quantitative",
+      "title": "苯环 C-C 键长误差 < 0.01 Å 且内角 120.0° ± 0.1°",
+      "pass_condition": "纯数学单测与浏览器点选实测均确认苯环全部 6 条 C-C 键长与 1.397 Å 误差 < 0.01 Å，全部 6 个环内角在 120.0° ± 0.1° 内。",
+      "verification": "verify_rubric.mjs + verify_ui.mjs"
+    },
+    {
+      "id": "QUANT-02",
+      "dimension": "quantitative",
+      "title": "A-T 碱基对 2 条氢键长度处于 2.7–3.1 Å 区间",
+      "pass_condition": "A-T 碱基对精确包含 2 条氢键（N6-H···O4 与 N3-H···N1），供体-受体距离均严格落在 [2.7, 3.1] Å。",
+      "verification": "verify_rubric.mjs + verify_ui.mjs"
+    },
+    {
+      "id": "QUANT-03",
+      "dimension": "quantitative",
+      "title": "空间填充模式原子半径严格放大且满足范德华顺序",
+      "pass_condition": "CPK 空间填充模式平均原子半径 > 球棍模式的 2.2 倍，且满足 r(C) > r(N) > r(O) > r(H)。",
+      "verification": "verify_rubric.mjs + verify_ui.mjs"
+    },
+    {
+      "id": "QUANT-04",
+      "dimension": "quantitative",
+      "title": "全流程零 console.error 与零 pageerror",
+      "pass_condition": "从加载、全分子切换、三模态、开关、测量到机位复位全程 console.error === 0 且 pageerror === 0（含无 /favicon.ico 404）。",
+      "verification": "verify_ui.mjs"
+    },
+    {
+      "id": "QUANT-05",
+      "dimension": "quantitative",
+      "title": "数据集字节一致、双键正交基垂直度与清单指纹零偏差",
+      "pass_condition": "02_inputs/molecules.json 与 03_reference_solution/src/data/molecules.json 字节完全一致；双键偏移向量与键轴点积绝对值 < 1e-6；manifest.sha256 核验 mismatched === 0。",
+      "verification": "verify_rubric.mjs + check_scope_and_manifest.mjs"
+    }
+  ]
+}

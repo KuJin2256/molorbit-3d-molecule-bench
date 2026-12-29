@@ -1,0 +1,145 @@
+{
+  "benchmark": "molorbit-3d-13032",
+  "generatedAt": "2026-12-29T11:07:29.970Z",
+  "total": 8,
+  "passed": 8,
+  "failed": 0,
+  "checks": [
+    {
+      "id": "MATH-01",
+      "name": "Input & reference molecules.json byte-for-byte identical",
+      "passed": true,
+      "detail": {
+        "inputBytes": 29866,
+        "appBytes": 29866
+      }
+    },
+    {
+      "id": "MATH-02",
+      "name": "4-molecule dataset topology, formulas, centroids & bond bounds valid",
+      "passed": true,
+      "detail": {
+        "moleculeIds": [
+          "caffeine",
+          "aspirin",
+          "benzene",
+          "at_base_pair"
+        ],
+        "errors": []
+      }
+    },
+    {
+      "id": "QUANT-01",
+      "name": "Benzene C-C bond error < 0.01 Å and all 6 interior angles 120.0° ± 0.1°",
+      "passed": true,
+      "detail": {
+        "benzCCLengths": [
+          1.39697,
+          1.397,
+          1.39697,
+          1.39697,
+          1.397,
+          1.39697
+        ],
+        "benzAngles": [
+          120.0008,
+          120.0008,
+          119.9985,
+          120.0008,
+          120.0008,
+          119.9985
+        ],
+        "maxBenzDistErr": 0.00002999999999997449,
+        "maxBenzAngErr": 0.0014999999999929514
+      }
+    },
+    {
+      "id": "QUANT-02",
+      "name": "A-T Base Pair has 2 Watson-Crick H-bonds strictly in [2.7, 3.1] Å",
+      "passed": true,
+      "detail": {
+        "count": 2,
+        "hbondMeasurements": [
+          {
+            "label": "N6-H···O4",
+            "donorAcceptorAngstrom": 2.9002,
+            "hydrogenAcceptorAngstrom": 1.8901,
+            "dhaAngleDeg": 180
+          },
+          {
+            "label": "N3-H···N1",
+            "donorAcceptorAngstrom": 2.85,
+            "hydrogenAcceptorAngstrom": 1.84,
+            "dhaAngleDeg": 180
+          }
+        ]
+      }
+    },
+    {
+      "id": "QUANT-03",
+      "name": "Space-Filling CPK radii > 2.2x Ball-and-Stick and preserve r(C)>r(N)>r(O)>r(H)",
+      "passed": true,
+      "detail": {
+        "vdwOrderOk": true,
+        "radiusRatios": {
+          "caffeine": {
+            "ballStick": 0.3342,
+            "spaceFilling": 1.0452,
+            "wireframe": 0.1608,
+            "sfToBsRatio": 3.128
+          },
+          "aspirin": {
+            "ballStick": 0.34,
+            "spaceFilling": 1.0622,
+            "wireframe": 0.1629,
+            "sfToBsRatio": 3.124
+          },
+          "benzene": {
+            "ballStick": 0.325,
+            "spaceFilling": 1.044,
+            "wireframe": 0.16,
+            "sfToBsRatio": 3.212
+          },
+          "at_base_pair": {
+            "ballStick": 0.343,
+            "spaceFilling": 1.0582,
+            "wireframe": 0.1623,
+            "sfToBsRatio": 3.085
+          }
+        },
+        "elements": [
+          "H",
+          "C",
+          "N",
+          "O"
+        ]
+      }
+    },
+    {
+      "id": "QUANT-05A",
+      "name": "Double & aromatic bond orthonormal offset vectors are unit & perpendicular (< 1e-6)",
+      "passed": true,
+      "detail": {
+        "checkedMultiBonds": 25,
+        "maxDotErr": 2.220446049250313e-16
+      }
+    },
+    {
+      "id": "MATH-06",
+      "name": "Thermal normal-mode displacement is finite, non-zero & physically bounded (< 0.15 Å)",
+      "passed": true,
+      "detail": {
+        "magH": 0.05233,
+        "magC": 0.03009
+      }
+    },
+    {
+      "id": "MATH-07",
+      "name": "Aspirin exhibits authentic 3D non-planar ester conformation (Z-span > 2.0 Å)",
+      "passed": true,
+      "detail": {
+        "zSpanAspirin": 3.5193
+      }
+    }
+  ]
+}

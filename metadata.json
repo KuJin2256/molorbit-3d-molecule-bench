@@ -1,0 +1,20 @@
+{
+  "problem_id": 13032,
+  "task_code": "04021",
+  "benchmark_name": "MolOrbit 3D: Multi-Conformation Organic & Biomolecular 3D Spatial Analysis Laboratory",
+  "track": "B1 Visual Coding 3D 场景",
+  "scenario": "分子结构",
+  "difficulty": "expert",
+  "license": "MIT",
+  "zero_cross_order_reuse": true,
+  "ai_training_and_modification_authorized": true,
+  "molecules": [
+    { "id": "caffeine", "formula": "C8H10N4O2", "atoms": 24, "bonds": 25 },
+    { "id": "aspirin", "formula": "C9H8O4", "atoms": 21, "bonds": 21 },
+    { "id": "benzene", "formula": "C6H6", "atoms": 12, "bonds": 12 },
+    { "id": "at_base_pair", "formula": "C10H11N7O2", "atoms": 30, "bonds": 33 }
+  ],
+  "runtime_dependencies": ["three@^0.172.0"],
+  "build_dependencies": ["vite@^6.0.0"],
+  "verification_dependencies": ["playwright@^1.50.0"]
+}

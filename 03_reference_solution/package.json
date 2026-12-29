@@ -1,0 +1,19 @@
+{
+  "name": "molorbit-3d-lab",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MolOrbit 3D: Multi-Conformation Organic & Biomolecular 3D Spatial Analysis Laboratory",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173"
+  },
+  "dependencies": {
+    "three": "^0.172.0"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}

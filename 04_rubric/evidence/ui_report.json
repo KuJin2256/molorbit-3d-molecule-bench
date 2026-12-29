@@ -1,0 +1,183 @@
+{
+  "benchmark": "molorbit-3d-13032",
+  "generatedAt": "2026-12-29T11:07:51.288Z",
+  "viewport": "1280x720",
+  "renderer": "SwiftShader WebGL",
+  "total": 9,
+  "passed": 9,
+  "failed": 0,
+  "screenshots": [
+    "evidence/01_caffeine_ball_stick.png",
+    "evidence/02_aspirin_space_filling.png",
+    "evidence/03_at_basepair_hbonds_cloud.png",
+    "evidence/04_benzene_measurement_angle.png"
+  ],
+  "checks": [
+    {
+      "id": "VIS-01",
+      "name": "1280x720 zero overflow and non-blank WebGL canvas",
+      "passed": true,
+      "detail": {
+        "layoutStats": {
+          "scrollW": 1280,
+          "clientW": 1280,
+          "scrollH": 720,
+          "clientH": 720,
+          "canvasW": 690,
+          "canvasH": 642,
+          "dataUrlLen": 224770,
+          "hasDataUrl": true
+        },
+        "initialMolecule": "caffeine"
+      }
+    },
+    {
+      "id": "VIS-04",
+      "name": "Active mode button RGB highlight distinct from inactive even under hover",
+      "passed": true,
+      "detail": {
+        "activeBg": "rgb(7, 99, 151)",
+        "activePressed": "true",
+        "activeHasClass": true,
+        "inactiveBg": "rgb(12, 63, 99)",
+        "inactivePressed": "false"
+      }
+    },
+    {
+      "id": "QUANT-03-UI",
+      "name": "Space-Filling CPK average atom radius strictly > 2.2x Ball-and-Stick in live probe",
+      "passed": true,
+      "detail": {
+        "bsRadius": 0.34,
+        "sfRadius": 1.0622,
+        "ratio": 3.124
+      }
+    },
+    {
+      "id": "FUNC-02",
+      "name": "Three display modes, electron cloud & thermal vibration toggles operate live",
+      "passed": true,
+      "detail": {
+        "wireframeRadius": 0.1629,
+        "atState": {
+          "id": "at_base_pair",
+          "hbonds": 2,
+          "cloud": true,
+          "vib": true,
+          "phase": 0.25
+        },
+        "toggleColors": {
+          "cloudBg": "rgb(4, 120, 87)",
+          "cloudPressed": "true",
+          "vibBg": "rgb(180, 83, 9)",
+          "vibPressed": "true"
+        }
+      }
+    },
+    {
+      "id": "FUNC-03",
+      "name": "Real mouse Raycasting 2-atom click measures Benzene C-C = 1.397 Å (< 0.01 Å)",
+      "passed": true,
+      "detail": {
+        "clicked": [
+          {
+            "index": 0,
+            "label": "C1",
+            "element": "C",
+            "x": 766.8,
+            "y": 386,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "label": "C2",
+            "element": "C",
+            "x": 703.9,
+            "y": 272.7,
+            "visible": true
+          }
+        ],
+        "selectedCount": 2,
+        "distanceAngstrom": 1.397
+      }
+    },
+    {
+      "id": "FUNC-04",
+      "name": "Real mouse Raycasting 3-atom click measures Benzene ∠C1-C2-C3 = 120.00° (±0.1°)",
+      "passed": true,
+      "detail": {
+        "clicked": [
+          {
+            "index": 0,
+            "label": "C1",
+            "element": "C",
+            "x": 766.8,
+            "y": 386,
+            "visible": true
+          },
+          {
+            "index": 1,
+            "label": "C2",
+            "element": "C",
+            "x": 703.9,
+            "y": 272.7,
+            "visible": true
+          },
+          {
+            "index": 2,
+            "label": "C3",
+            "element": "C",
+            "x": 568.1,
+            "y": 272.7,
+            "visible": true
+          }
+        ],
+        "selectedCount": 3,
+        "angleDeg": 120,
+        "pillTexts": [
+          "1.397 Å",
+          "∠ 120.00°"
+        ]
+      }
+    },
+    {
+      "id": "FUNC-05",
+      "name": "Element filter, clear measurement & camera orbit/reset all function accurately",
+      "passed": true,
+      "detail": {
+        "filteredN": "N",
+        "clearedCount": 0,
+        "camDragged": [
+          -6.429,
+          -0.656,
+          6.161
+        ],
+        "camReset": [
+          0,
+          2.4,
+          8.6
+        ]
+      }
+    },
+    {
+      "id": "FUNC-01",
+      "name": "All 4 molecules switch cleanly with matching formulas",
+      "passed": true,
+      "detail": {
+        "caffeine": "C8H10N4O2",
+        "aspirin": "C9H8O4",
+        "at_base_pair": "C10H11N7O2",
+        "benzene": "C6H6"
+      }
+    },
+    {
+      "id": "QUANT-04",
+      "name": "Zero console.error and zero pageerror across entire E2E flow",
+      "passed": true,
+      "detail": {
+        "consoleErrors": [],
+        "pageErrors": []
+      }
+    }
+  ]
+}

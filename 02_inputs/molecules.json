@@ -1,0 +1,1452 @@
+{
+  "schemaVersion": "1.0.0",
+  "units": {
+    "coordinates": "angstrom",
+    "angles": "degree"
+  },
+  "cpkElements": {
+    "H": {
+      "name": "氢",
+      "englishName": "Hydrogen",
+      "atomicNumber": 1,
+      "color": "#e2e8f0",
+      "covalentRadius": 0.31,
+      "vdwRadius": 1.2,
+      "electronegativity": 2.2
+    },
+    "C": {
+      "name": "碳",
+      "englishName": "Carbon",
+      "atomicNumber": 6,
+      "color": "#475569",
+      "covalentRadius": 0.76,
+      "vdwRadius": 1.7,
+      "electronegativity": 2.55
+    },
+    "N": {
+      "name": "氮",
+      "englishName": "Nitrogen",
+      "atomicNumber": 7,
+      "color": "#2563eb",
+      "covalentRadius": 0.71,
+      "vdwRadius": 1.55,
+      "electronegativity": 3.04
+    },
+    "O": {
+      "name": "氧",
+      "englishName": "Oxygen",
+      "atomicNumber": 8,
+      "color": "#dc2626",
+      "covalentRadius": 0.66,
+      "vdwRadius": 1.52,
+      "electronegativity": 3.44
+    }
+  },
+  "molecules": [
+    {
+      "id": "caffeine",
+      "name": "咖啡因",
+      "englishName": "Caffeine",
+      "formula": "C8H10N4O2",
+      "molarMass": 194.19,
+      "category": "嘌呤生物碱",
+      "summary": "黄嘌呤稠合双环骨架，含 2 个共轭羰基双键（C=O）、2 个环内双键及 3 个三维四面体甲基。",
+      "defaultCamera": [
+        2,
+        3.1,
+        11.4
+      ],
+      "atoms": [
+        {
+          "index": 0,
+          "label": "N1",
+          "element": "N",
+          "group": "purine_ring",
+          "x": -1.7117,
+          "y": 0.4394,
+          "z": 0
+        },
+        {
+          "index": 1,
+          "label": "C2",
+          "element": "C",
+          "group": "purine_ring",
+          "x": -1.6877,
+          "y": -0.9356,
+          "z": 0
+        },
+        {
+          "index": 2,
+          "label": "N3",
+          "element": "N",
+          "group": "purine_ring",
+          "x": -0.4737,
+          "y": -1.6206,
+          "z": 0
+        },
+        {
+          "index": 3,
+          "label": "C4",
+          "element": "C",
+          "group": "purine_ring",
+          "x": 0.7123,
+          "y": -0.9356,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "label": "C5",
+          "element": "C",
+          "group": "purine_ring",
+          "x": 0.7123,
+          "y": 0.4244,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "label": "C6",
+          "element": "C",
+          "group": "purine_ring",
+          "x": -0.5257,
+          "y": 1.1394,
+          "z": 0
+        },
+        {
+          "index": 6,
+          "label": "N7",
+          "element": "N",
+          "group": "purine_ring",
+          "x": 2.0223,
+          "y": 0.8494,
+          "z": 0
+        },
+        {
+          "index": 7,
+          "label": "C8",
+          "element": "C",
+          "group": "purine_ring",
+          "x": 2.8123,
+          "y": -0.2556,
+          "z": 0
+        },
+        {
+          "index": 8,
+          "label": "N9",
+          "element": "N",
+          "group": "purine_ring",
+          "x": 2.0123,
+          "y": -1.3556,
+          "z": 0
+        },
+        {
+          "index": 9,
+          "label": "C10",
+          "element": "C",
+          "group": "methyl",
+          "x": -2.9859,
+          "y": 1.1522,
+          "z": 0
+        },
+        {
+          "index": 10,
+          "label": "O11",
+          "element": "O",
+          "group": "carbonyl",
+          "x": -2.7402,
+          "y": -1.5625,
+          "z": 0
+        },
+        {
+          "index": 11,
+          "label": "C12",
+          "element": "C",
+          "group": "methyl",
+          "x": -0.4664,
+          "y": -3.0806,
+          "z": 0
+        },
+        {
+          "index": 12,
+          "label": "O13",
+          "element": "O",
+          "group": "carbonyl",
+          "x": -0.5315,
+          "y": 2.3644,
+          "z": 0
+        },
+        {
+          "index": 13,
+          "label": "C14",
+          "element": "C",
+          "group": "methyl",
+          "x": 2.479,
+          "y": 2.2361,
+          "z": 0
+        },
+        {
+          "index": 14,
+          "label": "H15",
+          "element": "H",
+          "group": "ring_h",
+          "x": 3.8972,
+          "y": -0.26,
+          "z": 0
+        },
+        {
+          "index": 15,
+          "label": "H16",
+          "element": "H",
+          "group": "methyl_h",
+          "x": -3.7375,
+          "y": 0.5529,
+          "z": 0.5138
+        },
+        {
+          "index": 16,
+          "label": "H17",
+          "element": "H",
+          "group": "methyl_h",
+          "x": -2.8685,
+          "y": 2.1063,
+          "z": 0.5138
+        },
+        {
+          "index": 17,
+          "label": "H18",
+          "element": "H",
+          "group": "methyl_h",
+          "x": -3.303,
+          "y": 1.3296,
+          "z": -1.0277
+        },
+        {
+          "index": 18,
+          "label": "H19",
+          "element": "H",
+          "group": "methyl_h",
+          "x": -0.4646,
+          "y": -3.4439,
+          "z": 1.0277
+        },
+        {
+          "index": 19,
+          "label": "H20",
+          "element": "H",
+          "group": "methyl_h",
+          "x": -1.3546,
+          "y": -3.4484,
+          "z": -0.5138
+        },
+        {
+          "index": 20,
+          "label": "H21",
+          "element": "H",
+          "group": "methyl_h",
+          "x": 0.4254,
+          "y": -3.4394,
+          "z": -0.5138
+        },
+        {
+          "index": 21,
+          "label": "H22",
+          "element": "H",
+          "group": "methyl_h",
+          "x": 2.1047,
+          "y": 2.742,
+          "z": 0.89
+        },
+        {
+          "index": 22,
+          "label": "H23",
+          "element": "H",
+          "group": "methyl_h",
+          "x": 3.5688,
+          "y": 2.2597,
+          "z": 0
+        },
+        {
+          "index": 23,
+          "label": "H24",
+          "element": "H",
+          "group": "methyl_h",
+          "x": 2.1047,
+          "y": 2.742,
+          "z": -0.89
+        }
+      ],
+      "bonds": [
+        {
+          "from": 0,
+          "to": 1,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 5,
+          "to": 0,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 8,
+          "to": 3,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 1,
+          "to": 10,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 5,
+          "to": 12,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 0,
+          "to": 9,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 2,
+          "to": 11,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 6,
+          "to": 13,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 7,
+          "to": 14,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 9,
+          "to": 15,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 9,
+          "to": 16,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 9,
+          "to": 17,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 11,
+          "to": 18,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 11,
+          "to": 19,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 11,
+          "to": 20,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 13,
+          "to": 21,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 13,
+          "to": 22,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 13,
+          "to": 23,
+          "order": 1,
+          "type": "single"
+        }
+      ]
+    },
+    {
+      "id": "aspirin",
+      "name": "阿司匹林",
+      "englishName": "Aspirin",
+      "formula": "C9H8O4",
+      "molarMass": 180.16,
+      "category": "芳香羧酸酯",
+      "summary": "乙酰水杨酸三维构象：苯环共轭平面邻位接羧基与 74° 立体扭转乙酰氧基，清晰呈现空间位阻。",
+      "defaultCamera": [
+        2.6,
+        3.2,
+        12.2
+      ],
+      "atoms": [
+        {
+          "index": 0,
+          "label": "C1",
+          "element": "C",
+          "group": "benzene_ring",
+          "x": 0.5456,
+          "y": -0.8771,
+          "z": 0.6074
+        },
+        {
+          "index": 1,
+          "label": "C2",
+          "element": "C",
+          "group": "benzene_ring",
+          "x": -0.1529,
+          "y": 0.3327,
+          "z": 0.6074
+        },
+        {
+          "index": 2,
+          "label": "C3",
+          "element": "C",
+          "group": "benzene_ring",
+          "x": -1.5499,
+          "y": 0.3327,
+          "z": 0.6074
+        },
+        {
+          "index": 3,
+          "label": "C4",
+          "element": "C",
+          "group": "benzene_ring",
+          "x": -2.2484,
+          "y": -0.8771,
+          "z": 0.6074
+        },
+        {
+          "index": 4,
+          "label": "C5",
+          "element": "C",
+          "group": "benzene_ring",
+          "x": -1.5499,
+          "y": -2.0869,
+          "z": 0.6074
+        },
+        {
+          "index": 5,
+          "label": "C6",
+          "element": "C",
+          "group": "benzene_ring",
+          "x": -0.1529,
+          "y": -2.0869,
+          "z": 0.6074
+        },
+        {
+          "index": 6,
+          "label": "C7",
+          "element": "C",
+          "group": "carboxyl",
+          "x": 2.0356,
+          "y": -0.8771,
+          "z": 0.6074
+        },
+        {
+          "index": 7,
+          "label": "O8",
+          "element": "O",
+          "group": "carboxyl",
+          "x": 2.6821,
+          "y": -1.8716,
+          "z": 0.8926
+        },
+        {
+          "index": 8,
+          "label": "O9",
+          "element": "O",
+          "group": "carboxyl",
+          "x": 2.751,
+          "y": 0.2234,
+          "z": 0.2918
+        },
+        {
+          "index": 9,
+          "label": "H10",
+          "element": "H",
+          "group": "carboxyl",
+          "x": 3.7141,
+          "y": 0.3345,
+          "z": 0.26
+        },
+        {
+          "index": 10,
+          "label": "O11",
+          "element": "O",
+          "group": "ester",
+          "x": 0.5421,
+          "y": 1.5365,
+          "z": 0.6074
+        },
+        {
+          "index": 11,
+          "label": "C12",
+          "element": "C",
+          "group": "ester",
+          "x": 0.5747,
+          "y": 2.255,
+          "z": -0.5469
+        },
+        {
+          "index": 12,
+          "label": "O13",
+          "element": "O",
+          "group": "ester",
+          "x": 1.1581,
+          "y": 3.3119,
+          "z": -0.628
+        },
+        {
+          "index": 13,
+          "label": "C14",
+          "element": "C",
+          "group": "ester_methyl",
+          "x": -0.1692,
+          "y": 1.6181,
+          "z": -1.6831
+        },
+        {
+          "index": 14,
+          "label": "H15",
+          "element": "H",
+          "group": "ring_h",
+          "x": -2.0934,
+          "y": 1.2741,
+          "z": 0.6074
+        },
+        {
+          "index": 15,
+          "label": "H16",
+          "element": "H",
+          "group": "ring_h",
+          "x": -3.3354,
+          "y": -0.8771,
+          "z": 0.6074
+        },
+        {
+          "index": 16,
+          "label": "H17",
+          "element": "H",
+          "group": "ring_h",
+          "x": -2.0934,
+          "y": -3.0283,
+          "z": 0.6074
+        },
+        {
+          "index": 17,
+          "label": "H18",
+          "element": "H",
+          "group": "ring_h",
+          "x": 0.3906,
+          "y": -3.0283,
+          "z": 0.6074
+        },
+        {
+          "index": 18,
+          "label": "H19",
+          "element": "H",
+          "group": "ester_methyl",
+          "x": 0.0064,
+          "y": 0.5424,
+          "z": -1.6748
+        },
+        {
+          "index": 19,
+          "label": "H20",
+          "element": "H",
+          "group": "ester_methyl",
+          "x": -1.236,
+          "y": 1.8129,
+          "z": -1.5735
+        },
+        {
+          "index": 20,
+          "label": "H21",
+          "element": "H",
+          "group": "ester_methyl",
+          "x": 0.1814,
+          "y": 2.0362,
+          "z": -2.6267
+        }
+      ],
+      "bonds": [
+        {
+          "from": 0,
+          "to": 1,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 5,
+          "to": 0,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 0,
+          "to": 6,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 6,
+          "to": 8,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 8,
+          "to": 9,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 1,
+          "to": 10,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 10,
+          "to": 11,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 11,
+          "to": 12,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 11,
+          "to": 13,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 2,
+          "to": 14,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 3,
+          "to": 15,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 4,
+          "to": 16,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 5,
+          "to": 17,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 13,
+          "to": 18,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 13,
+          "to": 19,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 13,
+          "to": 20,
+          "order": 1,
+          "type": "single"
+        }
+      ]
+    },
+    {
+      "id": "benzene",
+      "name": "苯环共轭体系",
+      "englishName": "Benzene",
+      "formula": "C6H6",
+      "molarMass": 78.11,
+      "category": "芳香共轭烃",
+      "summary": "严格平面正六边形 sp2 共轭体系，全部 C-C 键长均一为 1.397 Å，环内键角严格为 120.00°。",
+      "defaultCamera": [
+        0,
+        2.4,
+        8.6
+      ],
+      "atoms": [
+        {
+          "index": 0,
+          "label": "C1",
+          "element": "C",
+          "group": "aromatic_ring",
+          "x": 1.397,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "index": 1,
+          "label": "C2",
+          "element": "C",
+          "group": "aromatic_ring",
+          "x": 0.6985,
+          "y": 1.2098,
+          "z": 0
+        },
+        {
+          "index": 2,
+          "label": "C3",
+          "element": "C",
+          "group": "aromatic_ring",
+          "x": -0.6985,
+          "y": 1.2098,
+          "z": 0
+        },
+        {
+          "index": 3,
+          "label": "C4",
+          "element": "C",
+          "group": "aromatic_ring",
+          "x": -1.397,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "label": "C5",
+          "element": "C",
+          "group": "aromatic_ring",
+          "x": -0.6985,
+          "y": -1.2098,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "label": "C6",
+          "element": "C",
+          "group": "aromatic_ring",
+          "x": 0.6985,
+          "y": -1.2098,
+          "z": 0
+        },
+        {
+          "index": 6,
+          "label": "H1",
+          "element": "H",
+          "group": "aromatic_h",
+          "x": 2.484,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "index": 7,
+          "label": "H2",
+          "element": "H",
+          "group": "aromatic_h",
+          "x": 1.242,
+          "y": 2.1512,
+          "z": 0
+        },
+        {
+          "index": 8,
+          "label": "H3",
+          "element": "H",
+          "group": "aromatic_h",
+          "x": -1.242,
+          "y": 2.1512,
+          "z": 0
+        },
+        {
+          "index": 9,
+          "label": "H4",
+          "element": "H",
+          "group": "aromatic_h",
+          "x": -2.484,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "index": 10,
+          "label": "H5",
+          "element": "H",
+          "group": "aromatic_h",
+          "x": -1.242,
+          "y": -2.1512,
+          "z": 0
+        },
+        {
+          "index": 11,
+          "label": "H6",
+          "element": "H",
+          "group": "aromatic_h",
+          "x": 1.242,
+          "y": -2.1512,
+          "z": 0
+        }
+      ],
+      "bonds": [
+        {
+          "from": 0,
+          "to": 1,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 5,
+          "to": 0,
+          "order": 1.5,
+          "type": "aromatic"
+        },
+        {
+          "from": 0,
+          "to": 6,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 1,
+          "to": 7,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 2,
+          "to": 8,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 3,
+          "to": 9,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 4,
+          "to": 10,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 5,
+          "to": 11,
+          "order": 1,
+          "type": "single"
+        }
+      ]
+    },
+    {
+      "id": "at_base_pair",
+      "name": "A-T 碱基对",
+      "englishName": "Adenine–Thymine Pair",
+      "formula": "C10H11N7O2",
+      "molarMass": 261.24,
+      "category": "DNA 沃森-克里克配对",
+      "summary": "腺嘌呤（A）与胸腺嘧啶（T）借由 2 条高方向性分子间氢键（N6-H···O4 = 2.900 Å，N3-H···N1 = 2.850 Å）稳定配对。",
+      "defaultCamera": [
+        0,
+        2.4,
+        16
+      ],
+      "atoms": [
+        {
+          "index": 0,
+          "label": "A_N1",
+          "element": "N",
+          "group": "adenine",
+          "x": -0.9759,
+          "y": -0.5439,
+          "z": 0
+        },
+        {
+          "index": 1,
+          "label": "A_C2",
+          "element": "C",
+          "group": "adenine",
+          "x": -0.9859,
+          "y": -1.8939,
+          "z": 0
+        },
+        {
+          "index": 2,
+          "label": "A_N3",
+          "element": "N",
+          "group": "adenine",
+          "x": -2.1359,
+          "y": -2.6139,
+          "z": 0
+        },
+        {
+          "index": 3,
+          "label": "A_C4",
+          "element": "C",
+          "group": "adenine",
+          "x": -3.3159,
+          "y": -1.9439,
+          "z": 0
+        },
+        {
+          "index": 4,
+          "label": "A_C5",
+          "element": "C",
+          "group": "adenine",
+          "x": -3.3159,
+          "y": -0.5639,
+          "z": 0
+        },
+        {
+          "index": 5,
+          "label": "A_C6",
+          "element": "C",
+          "group": "adenine",
+          "x": -2.1359,
+          "y": 0.1361,
+          "z": 0
+        },
+        {
+          "index": 6,
+          "label": "A_N7",
+          "element": "N",
+          "group": "adenine",
+          "x": -4.6409,
+          "y": -0.1539,
+          "z": 0
+        },
+        {
+          "index": 7,
+          "label": "A_C8",
+          "element": "C",
+          "group": "adenine",
+          "x": -5.4309,
+          "y": -1.2539,
+          "z": 0
+        },
+        {
+          "index": 8,
+          "label": "A_N9",
+          "element": "N",
+          "group": "adenine",
+          "x": -4.6309,
+          "y": -2.3539,
+          "z": 0
+        },
+        {
+          "index": 9,
+          "label": "A_N6",
+          "element": "N",
+          "group": "adenine",
+          "x": -2.1359,
+          "y": 1.4761,
+          "z": 0
+        },
+        {
+          "index": 10,
+          "label": "A_H6A",
+          "element": "H",
+          "group": "adenine",
+          "x": -1.1259,
+          "y": 1.4656,
+          "z": 0
+        },
+        {
+          "index": 11,
+          "label": "A_H6B",
+          "element": "H",
+          "group": "adenine",
+          "x": -3.0106,
+          "y": 1.9811,
+          "z": 0
+        },
+        {
+          "index": 12,
+          "label": "A_H2",
+          "element": "H",
+          "group": "adenine",
+          "x": -0.0604,
+          "y": -2.4601,
+          "z": 0
+        },
+        {
+          "index": 13,
+          "label": "A_H8",
+          "element": "H",
+          "group": "adenine",
+          "x": -6.5159,
+          "y": -1.2539,
+          "z": 0
+        },
+        {
+          "index": 14,
+          "label": "A_H9",
+          "element": "H",
+          "group": "adenine",
+          "x": -5.1865,
+          "y": -3.1974,
+          "z": 0
+        },
+        {
+          "index": 15,
+          "label": "T_N1",
+          "element": "N",
+          "group": "thymine",
+          "x": 4.2441,
+          "y": -0.5139,
+          "z": 0
+        },
+        {
+          "index": 16,
+          "label": "T_C2",
+          "element": "C",
+          "group": "thymine",
+          "x": 3.0641,
+          "y": -1.2239,
+          "z": 0
+        },
+        {
+          "index": 17,
+          "label": "T_N3",
+          "element": "N",
+          "group": "thymine",
+          "x": 1.8741,
+          "y": -0.5439,
+          "z": 0
+        },
+        {
+          "index": 18,
+          "label": "T_C4",
+          "element": "C",
+          "group": "thymine",
+          "x": 1.8341,
+          "y": 0.8311,
+          "z": 0
+        },
+        {
+          "index": 19,
+          "label": "T_C5",
+          "element": "C",
+          "group": "thymine",
+          "x": 3.0641,
+          "y": 1.5661,
+          "z": 0
+        },
+        {
+          "index": 20,
+          "label": "T_C6",
+          "element": "C",
+          "group": "thymine",
+          "x": 4.2341,
+          "y": 0.8661,
+          "z": 0
+        },
+        {
+          "index": 21,
+          "label": "T_O2",
+          "element": "O",
+          "group": "thymine",
+          "x": 3.0641,
+          "y": -2.4539,
+          "z": 0
+        },
+        {
+          "index": 22,
+          "label": "T_O4",
+          "element": "O",
+          "group": "thymine",
+          "x": 0.7641,
+          "y": 1.4461,
+          "z": 0
+        },
+        {
+          "index": 23,
+          "label": "T_C7",
+          "element": "C",
+          "group": "thymine",
+          "x": 3.0741,
+          "y": 3.0661,
+          "z": 0
+        },
+        {
+          "index": 24,
+          "label": "T_H3",
+          "element": "H",
+          "group": "thymine",
+          "x": 0.8641,
+          "y": -0.5439,
+          "z": 0
+        },
+        {
+          "index": 25,
+          "label": "T_H6",
+          "element": "H",
+          "group": "thymine",
+          "x": 5.1737,
+          "y": 1.4086,
+          "z": 0
+        },
+        {
+          "index": 26,
+          "label": "T_H1",
+          "element": "H",
+          "group": "thymine",
+          "x": 5.1188,
+          "y": -1.0189,
+          "z": 0
+        },
+        {
+          "index": 27,
+          "label": "T_H7A",
+          "element": "H",
+          "group": "thymine",
+          "x": 2.1866,
+          "y": 3.4353,
+          "z": 0.5138
+        },
+        {
+          "index": 28,
+          "label": "T_H7B",
+          "element": "H",
+          "group": "thymine",
+          "x": 3.9665,
+          "y": 3.4235,
+          "z": 0.5138
+        },
+        {
+          "index": 29,
+          "label": "T_H7C",
+          "element": "H",
+          "group": "thymine",
+          "x": 3.0765,
+          "y": 3.4294,
+          "z": -1.0277
+        }
+      ],
+      "bonds": [
+        {
+          "from": 0,
+          "to": 1,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 1,
+          "to": 2,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 2,
+          "to": 3,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 3,
+          "to": 4,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 4,
+          "to": 5,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 5,
+          "to": 0,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 4,
+          "to": 6,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 6,
+          "to": 7,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 7,
+          "to": 8,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 8,
+          "to": 3,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 5,
+          "to": 9,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 9,
+          "to": 10,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 9,
+          "to": 11,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 1,
+          "to": 12,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 7,
+          "to": 13,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 8,
+          "to": 14,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 15,
+          "to": 16,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 16,
+          "to": 17,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 17,
+          "to": 18,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 18,
+          "to": 19,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 19,
+          "to": 20,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 20,
+          "to": 15,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 16,
+          "to": 21,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 18,
+          "to": 22,
+          "order": 2,
+          "type": "double"
+        },
+        {
+          "from": 19,
+          "to": 23,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 17,
+          "to": 24,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 20,
+          "to": 25,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 15,
+          "to": 26,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 23,
+          "to": 27,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 23,
+          "to": 28,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 23,
+          "to": 29,
+          "order": 1,
+          "type": "single"
+        },
+        {
+          "from": 9,
+          "to": 22,
+          "hydrogen": 10,
+          "order": 0.5,
+          "type": "hbond",
+          "label": "N6-H···O4"
+        },
+        {
+          "from": 17,
+          "to": 0,
+          "hydrogen": 24,
+          "order": 0.5,
+          "type": "hbond",
+          "label": "N3-H···N1"
+        }
+      ]
+    }
+  ]
+}

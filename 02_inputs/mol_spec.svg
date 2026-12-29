@@ -1,0 +1,200 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="MolOrbit 3D Laboratory Specification">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c16"/>
+      <stop offset="55%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#09101d"/>
+    </linearGradient>
+    <radialGradient id="stageGlow" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#173452" stop-opacity="0.58"/>
+      <stop offset="65%" stop-color="#0d1b30" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#070c16" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="atomC" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#9ca3af"/>
+      <stop offset="60%" stop-color="#4b5563"/>
+      <stop offset="100%" stop-color="#1f2937"/>
+    </radialGradient>
+    <radialGradient id="atomN" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="60%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <radialGradient id="atomO" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#fca5a5"/>
+      <stop offset="60%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#7f1d1d"/>
+    </radialGradient>
+    <radialGradient id="atomH" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="65%" stop-color="#dbe4f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+    <linearGradient id="accentCyan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas Backdrop -->
+  <rect width="1280" height="720" fill="url(#bgGrad)"/>
+
+  <!-- Top Header Bar (56px) -->
+  <rect x="0" y="0" width="1280" height="56" fill="#0d1729" stroke="#1e293b" stroke-width="1"/>
+  <circle cx="28" cy="28" r="10" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  <circle cx="28" cy="28" r="3.5" fill="#38bdf8"/>
+  <ellipse cx="28" cy="28" rx="16" ry="6" fill="none" stroke="#06b6d4" stroke-width="1.2" transform="rotate(-28 28 28)"/>
+  <text x="54" y="25" fill="#f1f5f9" font-family="Segoe UI, system-ui, sans-serif" font-size="16" font-weight="700">MolOrbit 3D</text>
+  <text x="54" y="42" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">多构象有机与生物分子三维空间解析实验室 · 1280×720 视觉与交互规范</text>
+
+  <!-- Header Badges -->
+  <rect x="972" y="15" width="136" height="26" rx="13" fill="#0f253d" stroke="#0284c7" stroke-width="1"/>
+  <text x="1040" y="32" text-anchor="middle" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600">Three.js WebGL PBR</text>
+  <rect x="1120" y="15" width="140" height="26" rx="13" fill="#13261f" stroke="#10b981" stroke-width="1"/>
+  <text x="1190" y="32" text-anchor="middle" fill="#6ee7b7" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600">Å / ° 实时几何测量</text>
+
+  <!-- Left Control Panel (270px) -->
+  <rect x="16" y="72" width="268" height="632" rx="12" fill="#0d1626" stroke="#1e2d45" stroke-width="1"/>
+  <text x="32" y="98" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MOLECULE LIBRARY · 4 样本</text>
+
+  <!-- Active Molecule Card -->
+  <rect x="30" y="110" width="240" height="46" rx="8" fill="#0e3a5c" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="44" y="130" fill="#f8fafc" font-family="Segoe UI, system-ui, sans-serif" font-size="13" font-weight="700">咖啡因 Caffeine</text>
+  <text x="44" y="147" fill="#bae6fd" font-family="Consolas, monospace" font-size="11">C8H10N4O2 · 24 atoms · 双环+羰基</text>
+
+  <!-- Other Molecule Cards -->
+  <rect x="30" y="164" width="240" height="42" rx="8" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="44" y="182" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">阿司匹林 Aspirin</text>
+  <text x="44" y="198" fill="#64748b" font-family="Consolas, monospace" font-size="10">C9H8O4 · 芳香环 + 非共面酯基</text>
+
+  <rect x="30" y="214" width="240" height="42" rx="8" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="44" y="232" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">苯环共轭体系 Benzene</text>
+  <text x="44" y="248" fill="#64748b" font-family="Consolas, monospace" font-size="10">C6H6 · C-C 1.397 Å · 120.0°</text>
+
+  <rect x="30" y="264" width="240" height="42" rx="8" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="44" y="282" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">A-T 碱基对 Base Pair</text>
+  <text x="44" y="298" fill="#64748b" font-family="Consolas, monospace" font-size="10">C10H11N7O2 · 2 条氢键 2.85–2.90 Å</text>
+
+  <!-- Display Mode Section -->
+  <text x="32" y="336" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">DISPLAY MODE · 三模态</text>
+  <rect x="30" y="348" width="76" height="32" rx="7" fill="#0284c7" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="68" y="368" text-anchor="middle" fill="#ffffff" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700">球棍</text>
+  <rect x="112" y="348" width="76" height="32" rx="7" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="150" y="368" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">空间填充</text>
+  <rect x="194" y="348" width="76" height="32" rx="7" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="232" y="368" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">线框</text>
+
+  <!-- Overlay & Dynamics -->
+  <text x="32" y="410" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">FIELD &amp; DYNAMICS</text>
+  <rect x="30" y="422" width="116" height="34" rx="7" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="88" y="443" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">电子云包络</text>
+  <rect x="154" y="422" width="116" height="34" rx="7" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="212" y="443" text-anchor="middle" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">简正热振动</text>
+
+  <!-- CPK Legend & Filter -->
+  <text x="32" y="486" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">CPK 元素高亮过滤</text>
+  <g transform="translate(30, 498)">
+    <rect x="0" y="0" width="240" height="84" rx="8" fill="#0a1220" stroke="#1c2a42" stroke-width="1"/>
+    <circle cx="24" cy="24" r="9" fill="url(#atomC)"/>
+    <text x="40" y="28" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">C 碳 (vdW 1.70 Å)</text>
+    <circle cx="148" cy="24" r="7" fill="url(#atomH)"/>
+    <text x="164" y="28" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">H 氢 (1.20 Å)</text>
+    <circle cx="24" cy="58" r="8.5" fill="url(#atomN)"/>
+    <text x="40" y="62" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">N 氮 (vdW 1.55 Å)</text>
+    <circle cx="148" cy="58" r="8.5" fill="url(#atomO)"/>
+    <text x="164" y="62" fill="#e2e8f0" font-family="Consolas, monospace" font-size="11">O 氧 (1.52 Å)</text>
+  </g>
+
+  <!-- Reset Camera Button -->
+  <rect x="30" y="646" width="240" height="38" rx="8" fill="#132238" stroke="#284266" stroke-width="1"/>
+  <text x="150" y="670" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="12" font-weight="600">复位标准观察机位</text>
+
+  <!-- Center 3D Viewport (688px wide) -->
+  <rect x="300" y="72" width="680" height="632" rx="14" fill="#08101e" stroke="#1e314d" stroke-width="1.2"/>
+  <rect x="301" y="73" width="678" height="630" rx="13" fill="url(#stageGlow)"/>
+
+  <!-- Subtle Reference Grid in Viewport -->
+  <g stroke="#1e3a5f" stroke-opacity="0.28" stroke-width="1">
+    <line x1="340" y1="590" x2="940" y2="590"/>
+    <line x1="380" y1="550" x2="900" y2="550"/>
+    <line x1="420" y1="510" x2="860" y2="510"/>
+    <line x1="640" y1="510" x2="640" y2="630"/>
+    <line x1="520" y1="510" x2="460" y2="630"/>
+    <line x1="760" y1="510" x2="820" y2="630"/>
+  </g>
+
+  <!-- Schematic 3D Molecule Illustration (Benzene + Double Bond + H-Bond Spec) -->
+  <g transform="translate(640, 355)">
+    <!-- Electron Cloud Envelope Hint -->
+    <ellipse cx="0" cy="0" rx="195" ry="138" fill="#0ea5e9" fill-opacity="0.08" stroke="#38bdf8" stroke-opacity="0.35" stroke-dasharray="6 5" stroke-width="1.4"/>
+
+    <!-- Aromatic Ring (Solid + Inner Dashed) -->
+    <polygon points="88,0 44,76 -44,76 -88,0 -44,-76 44,-76" fill="none" stroke="#94a3b8" stroke-width="6"/>
+    <polygon points="72,0 36,62 -36,62 -72,0 -36,-62 36,-62" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-dasharray="9 6"/>
+
+    <!-- Parallel Double Bond Callout (C=O) -->
+    <line x1="88" y1="-7" x2="162" y2="-7" stroke="#e2e8f0" stroke-width="4.5"/>
+    <line x1="88" y1="7" x2="162" y2="7" stroke="#e2e8f0" stroke-width="4.5"/>
+
+    <!-- Hydrogen Bond Callout (N-H...O) -->
+    <line x1="-88" y1="0" x2="-170" y2="0" stroke="#fbbf24" stroke-width="3.5" stroke-dasharray="8 6"/>
+
+    <!-- Measurement Overlay (Angle & Distance) -->
+    <line x1="44" y1="-76" x2="-44" y2="-76" stroke="#22d3ee" stroke-width="2" stroke-dasharray="4 4"/>
+    <path d="M 18,-76 A 26,26 0 0,0 31,-54" fill="none" stroke="#34d399" stroke-width="2.2"/>
+    <rect x="-42" y="-114" width="84" height="22" rx="6" fill="#0f293a" stroke="#22d3ee" stroke-width="1"/>
+    <text x="0" y="-99" text-anchor="middle" fill="#67e8f9" font-family="Consolas, monospace" font-size="11" font-weight="700">1.397 Å</text>
+    <rect x="44" y="-56" width="66" height="20" rx="5" fill="#0d2f24" stroke="#34d399" stroke-width="1"/>
+    <text x="77" y="-42" text-anchor="middle" fill="#6ee7b7" font-family="Consolas, monospace" font-size="10" font-weight="700">120.00°</text>
+
+    <!-- Atoms -->
+    <circle cx="88" cy="0" r="18" fill="url(#atomC)"/>
+    <circle cx="44" cy="76" r="18" fill="url(#atomC)"/>
+    <circle cx="-44" cy="76" r="18" fill="url(#atomC)"/>
+    <circle cx="-88" cy="0" r="18" fill="url(#atomN)"/>
+    <circle cx="-44" cy="-76" r="18" fill="url(#atomC)" stroke="#22d3ee" stroke-width="2.5"/>
+    <circle cx="44" cy="-76" r="18" fill="url(#atomC)" stroke="#34d399" stroke-width="2.5"/>
+    <circle cx="164" cy="0" r="17" fill="url(#atomO)"/>
+    <circle cx="-174" cy="0" r="13" fill="url(#atomH)"/>
+  </g>
+
+  <!-- Viewport Legend Bar -->
+  <rect x="320" y="652" width="640" height="36" rx="8" fill="#0c182b" fill-opacity="0.92" stroke="#1e314d" stroke-width="1"/>
+  <text x="336" y="674" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">键型规范：单键(实柱) · 平行双键(法向对称双柱) · 芳香共轭(实+虚) · 氢键(青金虚线) · 点击原子测 Å / °</text>
+
+  <!-- Right Inspector Panel (268px) -->
+  <rect x="996" y="72" width="268" height="632" rx="12" fill="#0d1626" stroke="#1e2d45" stroke-width="1"/>
+  <text x="1012" y="98" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">MOLECULAR TELEMETRY</text>
+
+  <!-- Telemetry Cards -->
+  <rect x="1010" y="112" width="116" height="58" rx="8" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="1022" y="132" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="10">化学式 Formula</text>
+  <text x="1022" y="156" fill="#f8fafc" font-family="Consolas, monospace" font-size="14" font-weight="700">C8H10N4O2</text>
+
+  <rect x="1134" y="112" width="116" height="58" rx="8" fill="#111d32" stroke="#1f314d" stroke-width="1"/>
+  <text x="1146" y="132" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="10">拓扑计数</text>
+  <text x="1146" y="156" fill="#7dd3fc" font-family="Consolas, monospace" font-size="14" font-weight="700">24A / 25B</text>
+
+  <!-- Measurement Tool Spec -->
+  <text x="1012" y="202" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">GEOMETRY MEASURER</text>
+  <rect x="1010" y="214" width="240" height="176" rx="8" fill="#0a1220" stroke="#1d3554" stroke-width="1"/>
+  <text x="1024" y="238" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">点选 2 原子 → 实时欧氏键长 (Å)</text>
+  <text x="1024" y="264" fill="#22d3ee" font-family="Consolas, monospace" font-size="18" font-weight="700">d(A,B) = 1.397 Å</text>
+  <line x1="1024" y1="280" x2="1236" y2="280" stroke="#1e293b" stroke-width="1"/>
+  <text x="1024" y="302" fill="#94a3b8" font-family="Segoe UI, system-ui, sans-serif" font-size="11">点选 3 原子 → 顶点夹角 ∠A-B-C (°)</text>
+  <text x="1024" y="328" fill="#34d399" font-family="Consolas, monospace" font-size="18" font-weight="700">∠ = 120.00°</text>
+  <rect x="1024" y="346" width="212" height="30" rx="6" fill="#16243b" stroke="#2d476c" stroke-width="1"/>
+  <text x="1130" y="365" text-anchor="middle" fill="#e2e8f0" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="600">清除测量标注</text>
+
+  <!-- Key Structural Notes -->
+  <text x="1012" y="422" fill="#7dd3fc" font-family="Segoe UI, system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1">BENCHMARK QUANT TARGETS</text>
+  <rect x="1010" y="434" width="240" height="250" rx="8" fill="#0a1220" stroke="#1c2a42" stroke-width="1"/>
+  <text x="1024" y="460" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• 苯环 C-C 键长误差 &lt; 0.01 Å</text>
+  <text x="1024" y="486" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• 苯环 6 内角均为 120.0° ± 0.1°</text>
+  <text x="1024" y="512" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• A-T 2 条氢键位于 2.7–3.1 Å</text>
+  <text x="1024" y="538" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• CPK 半径严格放大且符合范德华</text>
+  <text x="1024" y="564" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• 双键法向严格垂直于局部平面</text>
+  <text x="1024" y="590" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• 控件 .is-active 不被 :hover 覆盖</text>
+  <text x="1024" y="616" fill="#cbd5e1" font-family="Segoe UI, system-ui, sans-serif" font-size="11">• window.__MOL_LAB__ 只读探针</text>
+  <text x="1024" y="642" fill="#6ee7b7" font-family="Consolas, monospace" font-size="11">console.error === 0 · 0 overflow</text>
+</svg>

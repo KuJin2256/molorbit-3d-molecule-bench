@@ -1,0 +1,12 @@
+{
+  "benchmark": "molorbit-3d-13032",
+  "problem_id": 13032,
+  "zero_cross_order_reuse": true,
+  "checkedAt": "2026-12-29T11:07:51.421Z",
+  "requiredDirsPresent": true,
+  "secretHits": [],
+  "verified": 37,
+  "mismatched": 0,
+  "mismatchDetails": [],
+  "passed": true
+}
